@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36893525/README.md)
-# active-directory-home-lab# Active Directory Home Lab
+# Active Directory Home Lab
 
 A hands-on lab where I build and manage an Active Directory environment for a fictional agency. This is a personal learning project, and all users and names in it are made up.
 
